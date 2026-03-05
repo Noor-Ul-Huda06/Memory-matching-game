@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Memory Matching Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameHeader">
+        <h2>Memory Matching Game</h2>
+        <label for="difficulty">Difficulty:</label>
+        <select id="difficulty">
+            <option value="easy">Easy (6 pairs)</option>
+            <option value="medium" selected>Medium (8 pairs)</option>
+            <option value="hard">Hard (12 pairs)</option>
+        </select>
+        <p>Moves: <span id="moves">0</span></p>
+        <p>Time: <span id="timer">0</span> seconds</p>
+    </div>
+    <div id="gameBoard"></div>
+    <div id="winMessage" style="display:none;">
+        <h2>You Win!</h2>
+        <button id="restart">Play Again</button>
+    </div>
+    <audio id="matchSound" src="audio/match.mp3"></audio>
+    <audio id="wrongSound" src="audio/wrong.mp3"></audio>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
